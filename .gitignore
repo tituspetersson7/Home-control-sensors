@@ -1,0 +1,16 @@
+# Real credentials and addresses: never commit
+config.py
+firmware/config.py
+
+# Python
+__pycache__/
+*.pyc
+
+# CAD backups, editor files
+*.FCBak
+.vscode/
+.idea/
+
+# Private floor plans and logs
+Floors/private_*/
+*.log

@@ -1,0 +1,638 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="297mm"
+   height="210mm"
+   viewBox="0 0 297 210"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75, 2025-12-25)"
+   sodipodi:docname="Block Diagram.svg"
+   inkscape:export-filename="Block Diagram.png"
+   inkscape:export-xdpi="164.20203"
+   inkscape:export-ydpi="164.20203"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="mm"
+     inkscape:connector-spacing="5"
+     inkscape:zoom="2.0917228"
+     inkscape:cx="454.41011"
+     inkscape:cy="516.79887"
+     inkscape:window-width="2560"
+     inkscape:window-height="1476"
+     inkscape:window-x="-12"
+     inkscape:window-y="-12"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer4" />
+  <defs
+     id="defs1">
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect12"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <inkscape:path-effect
+       effect="bspline"
+       id="path-effect11"
+       is_visible="true"
+       lpeversion="1.3"
+       weight="33.333333"
+       steps="2"
+       helper_size="0"
+       apply_no_weight="true"
+       apply_with_weight="true"
+       only_selected="false"
+       uniform="false" />
+    <rect
+       x="310.74864"
+       y="484.76787"
+       width="87.965767"
+       height="21.991442"
+       id="rect8" />
+    <rect
+       x="302.14329"
+       y="361.42457"
+       width="272.50265"
+       height="59.281278"
+       id="rect7" />
+    <rect
+       x="347.08232"
+       y="368.11761"
+       width="140.554"
+       height="42.070584"
+       id="rect6" />
+    <rect
+       x="374.81066"
+       y="304.05559"
+       width="108.04491"
+       height="64.062026"
+       id="rect5" />
+    <rect
+       x="224.21709"
+       y="479.50905"
+       width="61.193577"
+       height="20.079143"
+       id="rect4" />
+    <rect
+       x="45.895183"
+       y="476.16252"
+       width="135.77325"
+       height="60.237428"
+       id="rect2" />
+    <rect
+       x="224.21709"
+       y="479.50906"
+       width="61.193577"
+       height="20.079144"
+       id="rect4-1" />
+    <rect
+       x="302.14328"
+       y="361.42456"
+       width="272.50266"
+       height="59.281277"
+       id="rect7-4" />
+    <rect
+       x="374.81067"
+       y="304.0556"
+       width="108.04491"
+       height="64.062027"
+       id="rect5-8" />
+    <rect
+       x="302.14328"
+       y="361.42456"
+       width="272.50266"
+       height="59.281277"
+       id="rect7-5" />
+    <rect
+       x="302.14328"
+       y="361.42456"
+       width="272.50266"
+       height="59.281277"
+       id="rect7-4-7" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-1" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-1-3" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-1-3-3" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-1-3-3-2" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-1-5" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-1-3-0" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-1-3-3-9" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-1-3-3-2-0" />
+    <rect
+       x="302.14328"
+       y="361.42456"
+       width="272.50266"
+       height="59.281277"
+       id="rect7-4-0" />
+    <rect
+       x="302.14328"
+       y="361.42456"
+       width="272.50266"
+       height="59.281277"
+       id="rect7-4-7-4" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-5" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-1-3-5" />
+    <rect
+       x="224.21709"
+       y="479.50906"
+       width="61.193577"
+       height="20.079144"
+       id="rect4-1-8" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-3" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-3-3" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-3-9" />
+    <rect
+       x="310.74863"
+       y="484.76788"
+       width="87.965767"
+       height="21.991442"
+       id="rect8-3-9-0" />
+    <rect
+       x="374.81067"
+       y="304.0556"
+       width="108.04491"
+       height="64.062027"
+       id="rect5-89" />
+    <rect
+       x="302.14328"
+       y="361.42456"
+       width="272.50266"
+       height="59.281277"
+       id="rect7-6" />
+  </defs>
+  <g
+     inkscape:label="ESP32-C3"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#33cccc;stroke-width:0.271769;stroke-linejoin:bevel;stroke-dasharray:1.08707, 1.08707"
+       id="rect1"
+       width="60"
+       height="90"
+       x="80"
+       y="24.499899"
+       ry="5.3211279"
+       inkscape:label="ESP32-C3" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.7612999,0,0,0.79348978,-198.39383,-208.27468)"
+       id="text5"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect5);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="title"><tspan
+         x="374.81055"
+         y="315.00265"
+         id="tspan14">ESP32-C3
+</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,4.806644,-50.173046)"
+       id="text6"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="description"><tspan
+         x="302.14258"
+         y="372.37179"
+         id="tspan22">Wi-Fi MCU, USB-C, MicroPython</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,7.9973978,-46.519832)"
+       id="text6-2"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7-4);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="description"><tspan
+         x="302.14258"
+         y="372.37179"
+         id="tspan23">Onboard LDO: 5 V → 3.3 V</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412912,-46.138199,-91.943227)"
+       id="text7"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="vbus"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan24">VBUS</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412912,-26.564923,-117.23394)"
+       id="text7-3"
+       style="text-align:end;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-1);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       x="87.965767"
+       y="0"><tspan
+         x="375.25391"
+         y="495.71554"
+         id="tspan25">3V3</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412912,-26.263368,-112.24342)"
+       id="text7-3-4"
+       style="text-align:end;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-1-3);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       x="87.965767"
+       y="0"><tspan
+         x="371.1875"
+         y="495.71554"
+         id="tspan26">GND</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412912,-26.672543,-107.23394)"
+       id="text7-3-4-8"
+       style="text-align:end;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-1-3-3);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       x="87.965767"
+       y="0"><tspan
+         x="360.04883"
+         y="495.71554"
+         id="tspan27">GPIO5</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412912,-26.672543,-102.23394)"
+       id="text7-3-4-8-0"
+       style="text-align:end;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-1-3-3-2);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       x="87.965767"
+       y="0"><tspan
+         x="360.04883"
+         y="495.71554"
+         id="tspan28">GPIO6</tspan></text>
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Power">
+    <rect
+       style="fill:#ff0000;stroke-width:0.193338;stroke-linejoin:bevel;stroke-dasharray:0.773351, 0.773351"
+       id="rect1-8"
+       width="50"
+       height="25"
+       x="4.4940376"
+       y="95.053001"
+       ry="12.5"
+       inkscape:label="Power"
+       rx="0" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.99783305,0,0,0.97470618,-35.017391,-363.39451)"
+       id="text2"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="title"><tspan
+         x="45.894531"
+         y="487.11007"
+         id="tspan29">Power</tspan></text>
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#fe0000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 54.494038,107.553 h 25.241379 c 0.132291,0 0.264583,2e-5 0.264583,4e-5 v 0"
+       id="path3"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="1"
+       inkscape:connection-start="#rect1-8"
+       inkscape:label="path" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.39270045,0,0,0.4180837,-26.582801,-98.742407)"
+       id="text4"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="connection"><tspan
+         x="224.2168"
+         y="490.45773"
+         id="tspan30">USB</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.39270045,0,0,0.4180837,-64.252921,-79.817631)"
+       id="text4-7"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-1);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="connection"><tspan
+         x="224.2168"
+         y="490.45773"
+         id="tspan31">5V in</tspan></text>
+    <path
+       style="fill:#ff0000;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 140,81.20016 h 40"
+       id="path9"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="display:inline;fill:#ff0000;fill-rule:evenodd;stroke:#000000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 140,86.34316 h 40"
+       id="path9-4"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:#ff0000;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 140,91.33016 h 40"
+       id="path9-8"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:#ff0000;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 140,96.27316 h 40"
+       id="path9-4-8"
+       inkscape:connector-type="polyline"
+       inkscape:connector-curvature="0" />
+    <path
+       style="fill:none;fill-rule:evenodd;stroke:#000000;stroke-width:0.443673px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 151.63229,130 V 86.414993"
+       id="path14"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="1" />
+    <circle
+       style="fill:#000000;stroke:#000000;stroke-width:0.1;stroke-linejoin:round;stroke-opacity:1"
+       id="path15"
+       cx="151.66226"
+       cy="86.456352"
+       r="1" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer4"
+     inkscape:label="UART">
+    <rect
+       style="fill:#00d400;stroke-width:0.295943;stroke-linejoin:bevel;stroke-dasharray:1.18376, 1.18376"
+       id="rect1-1-8"
+       width="80"
+       height="70"
+       x="80"
+       y="130"
+       ry="5.6107025"
+       inkscape:label="VEML7700" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.76129991,0,0,0.79348978,-178.13725,-99.028496)"
+       id="text5-4"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect5-89);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="title"><tspan
+         x="374.81055"
+         y="315.00265"
+         id="tspan32">UART</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.39270046,0,0,0.41808371,-7.8049302,-80.845922)"
+       id="text4-7-7"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-1-8);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="connection"><tspan
+         x="224.2168"
+         y="490.45773"
+         id="tspan33">5V</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,19.748052,57.888887)"
+       id="text6-4"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7-6);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="description"><tspan
+         x="302.14258"
+         y="372.37179"
+         id="tspan34">HLK-LD2450, 24 GHz radar</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0,-0.41215194,0.40412911,0,-96.64856,241.38527)"
+       id="text7-33"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-3);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="vbus"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan35">GPIO4 (TX)</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0,-0.41215194,0.40412911,0,-86.807212,266.34946)"
+       id="text7-33-9"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-3-9);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="vbus"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan36">TX</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0,-0.41215194,0.40412911,0,-96.807212,266.74068)"
+       id="text7-33-9-6"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-3-9-0);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="vbus"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan37">RX</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0,-0.41215194,0.40412911,0,-86.64856,241.7765)"
+       id="text7-33-4"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-3-3);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="vbus"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan38">GPIO3 (RX)</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412911,-7.2633678,-60.743278)"
+       id="text7-3-4-6"
+       style="text-align:end;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-1-3-5);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       x="87.965767"
+       y="0"><tspan
+         x="371.1875"
+         y="495.71554"
+         id="tspan39">GND</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412911,-43.987858,-63.020109)"
+       id="text7-7"
+       style="writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-5);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="vbus"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan40">VIN</tspan></text>
+    <path
+       style="fill:#ff0000;fill-rule:evenodd;stroke:#ff0000;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="M 88.532291,114.4999 V 130"
+       id="path13"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="1" />
+    <path
+       style="fill:#ff0000;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 101.86729,114.454 v 15.5001"
+       id="path13-5"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="1" />
+    <path
+       style="fill:#ff0000;fill-rule:evenodd;stroke:#0000ff;stroke-width:0.264583px;stroke-linecap:butt;stroke-linejoin:miter;stroke-opacity:1"
+       d="m 111.76129,114.525 v 15.5001"
+       id="path13-5-6"
+       inkscape:connector-type="orthogonal"
+       inkscape:connector-curvature="1" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer3"
+     inkscape:label="Sensor">
+    <rect
+       style="fill:#ffff00;stroke-width:0.313812;stroke-linejoin:bevel;stroke-dasharray:1.25524, 1.25524"
+       id="rect1-1"
+       width="80"
+       height="90"
+       x="180"
+       y="24.499899"
+       ry="5.3211279"
+       inkscape:label="VEML7700" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.76129991,0,0,0.79348978,-105.94765,-208.17482)"
+       id="text5-8"
+       style="text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect5-8);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="title"
+       x="54.022453"
+       y="0"><tspan
+         x="419.63877"
+         y="315.00265"
+         id="tspan42">I<tspan
+   style="font-size:65%;baseline-shift:super"
+   id="tspan41">2</tspan>C</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412911,53.861801,-117.11462)"
+       id="text7-3-1"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-1-5);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       x="-9.326169e-08"
+       y="0"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan43">VDD</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412911,53.44687,-112.12409)"
+       id="text7-3-4-89"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-1-3-0);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       x="-9.326169e-08"
+       y="0"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan44">GND</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412911,53.600986,-107.11462)"
+       id="text7-3-4-8-4"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-1-3-3-9);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       x="-9.326169e-08"
+       y="0"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan45">SDA</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.41215194,0,0,0.40412911,53.600986,-102.11462)"
+       id="text7-3-4-8-0-6"
+       style="text-align:start;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8-1-3-3-2-0);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       x="-9.326169e-08"
+       y="0"><tspan
+         x="310.74805"
+         y="495.71554"
+         id="tspan46">SCL</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,104.22929,-38.172575)"
+       id="text6-27"
+       style="text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7-5);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="description"
+       x="136.25133"
+       y="0" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,104.41109,-52.440113)"
+       id="text6-2-5"
+       style="text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7-4-7);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="description"
+       x="136.25133"
+       y="0"><tspan
+         x="386.26953"
+         y="372.37179"
+         id="tspan47">Onboard pull-ups
+</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,104.4621,-48.778914)"
+       id="text6-2-5-2"
+       style="text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7-4-7-4);display:inline;fill:#000000;stroke-width:1.51181;stroke-linejoin:bevel;stroke-dasharray:6.04724, 6.04724"
+       inkscape:label="description"
+       x="136.25133"
+       y="0"><tspan
+         x="323.53027"
+         y="372.37179"
+         id="tspan48">Onboard decoupling (100 nF + 10 μF) </tspan><tspan
+         x="353.8291"
+         y="387.37179"
+         id="tspan49">between 3V3/VDD and GND</tspan></text>
+  </g>
+</svg>
