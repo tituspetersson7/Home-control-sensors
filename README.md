@@ -7,6 +7,11 @@ sensor network, and a host application that turns raw radar and sensor readings 
 **Status.** Sensing and occupancy counting work. Controlling lamps and thermostats from
 that data is not connected yet.
 
+<img src="docs/node-open.jpg" alt="Sensor node with the lid off: ENS160 air-quality board and HLK-LD2450 radar in the 3D-printed PETG enclosure" width="420">
+
+*A node with the lid off: ENS160 air-quality board and HLK-LD2450 radar in the printed
+enclosure, with the ESP32-C3 and wiring underneath.*
+
 ## What it does
 
 ```
